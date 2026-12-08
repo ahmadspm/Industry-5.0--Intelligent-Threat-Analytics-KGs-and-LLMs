@@ -86,3 +86,9 @@ Once loaded, the BRIDG-ICS KG supports enrichment-driven threat reasoning, multi
 Contains example queries for multi-hop reasoning, attack-path exploration, centrality analysis, and risk-ranking over the constructed KG.
 You can adapt/expand this list as needed (e.g., separate files for ATT&CK, ICS testbed, or synthetic data).
 
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Copyright (c) 2025-2026 BRIDG-ICS Authors.
+
+Note: third-party datasets (MITRE ATT&CK, CAPEC, CWE, NVD CVE, ICSA) remain subject to their own original terms of use.
